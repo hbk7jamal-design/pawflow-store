@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Orders — PawFlow</title>
+    <meta name="robots" content="noindex">
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%230f766e'/%3E%3Cpath d='M20 17c4.6 0 8 3.4 8 7.3 0 3.3-2.8 5-5.2 5-1.1 0-1.9-.6-2.8-.6s-1.7.6-2.8.6c-2.4 0-5.2-1.7-5.2-5 0-3.9 3.4-7.3 8-7.3Z' fill='%23fbf6ee'/%3E%3Ccircle cx='12.6' cy='13.4' r='2.9' fill='%23fbf6ee'/%3E%3Ccircle cx='20' cy='9.8' r='2.9' fill='%23fbf6ee'/%3E%3Ccircle cx='27.4' cy='13.4' r='2.9' fill='%23fbf6ee'/%3E%3C/svg%3E"
+    >
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/admin.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap site-header__inner">
+        <a class="brand" href="/" aria-label="PawFlow home">
+          <svg class="brand__mark" viewBox="0 0 40 40" width="34" height="34" aria-hidden="true">
+            <rect width="40" height="40" rx="12" fill="#0f766e"></rect>
+            <path
+              d="M20 17c4.6 0 8 3.4 8 7.3 0 3.3-2.8 5-5.2 5-1.1 0-1.9-.6-2.8-.6s-1.7.6-2.8.6c-2.4 0-5.2-1.7-5.2-5 0-3.9 3.4-7.3 8-7.3Z"
+              fill="#fbf6ee"
+            ></path>
+            <circle cx="12.6" cy="13.4" r="2.9" fill="#fbf6ee"></circle>
+            <circle cx="20" cy="9.8" r="2.9" fill="#fbf6ee"></circle>
+            <circle cx="27.4" cy="13.4" r="2.9" fill="#fbf6ee"></circle>
+          </svg>
+          <span>Paw<span class="brand__flow">Flow</span></span>
+        </a>
+        <a class="button button--ghost button--small" href="/">Back to store</a>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="admin" aria-labelledby="admin-title">
+        <div class="admin__login" id="admin-login">
+          <p class="eyebrow">Store owner</p>
+          <h1 id="admin-title">Your orders</h1>
+          <p>Enter the admin password from your server settings to see paid orders.</p>
+          <form id="admin-form" novalidate>
+            <label for="admin-password">Admin password</label>
+            <input
+              id="admin-password"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              required
+            >
+            <button class="button button--primary button--block" type="submit" id="admin-submit">
+              Show orders
+            </button>
+          </form>
+          <p class="admin__error" id="admin-error" role="alert" hidden></p>
+        </div>
+
+        <div id="admin-orders" hidden>
+          <div class="admin__head">
+            <div>
+              <p class="eyebrow">Store owner</p>
+              <h1>Paid orders</h1>
+            </div>
+            <div class="admin__actions">
+              <button class="button button--ghost button--small" type="button" id="admin-refresh">
+                Refresh
+              </button>
+              <button class="button button--ghost button--small" type="button" id="admin-export">
+                Download CSV
+              </button>
+              <button class="button button--ghost button--small" type="button" id="admin-signout">
+                Sign out
+              </button>
+            </div>
+          </div>
+
+          <div class="admin__stats">
+            <div class="stat">
+              <p class="stat__label">Paid orders</p>
+              <p class="stat__value" id="admin-count">0</p>
+            </div>
+            <div class="stat">
+              <p class="stat__label">Total received</p>
+              <p class="stat__value" id="admin-revenue">$0.00</p>
+            </div>
+          </div>
+
+          <div class="admin__bar">
+            <p>Newest orders first. Send each order to your supplier, then mark it as shipped there.</p>
+          </div>
+
+          <div class="table-wrap" id="admin-table-wrap" hidden>
+            <table class="orders">
+              <thead>
+                <tr>
+                  <th scope="col">Order</th>
+                  <th scope="col">Customer</th>
+                  <th scope="col">Items</th>
+                  <th scope="col">Ship to</th>
+                  <th scope="col">Total</th>
+                  <th scope="col">Email</th>
+                </tr>
+              </thead>
+              <tbody id="admin-rows"></tbody>
+            </table>
+          </div>
+          <div class="admin__empty" id="admin-empty" hidden>
+            No paid orders yet. Orders show up here after a customer pays.
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer site-footer--slim">
+      <div class="wrap">
+        <p>© 2026 PawFlow · Keep this page private. Do not share your admin password.</p>
+      </div>
+    </footer>
+  </body>
+</html>

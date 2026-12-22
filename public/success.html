@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Order status — PawFlow</title>
+    <meta name="robots" content="noindex">
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%230f766e'/%3E%3Cpath d='M20 17c4.6 0 8 3.4 8 7.3 0 3.3-2.8 5-5.2 5-1.1 0-1.9-.6-2.8-.6s-1.7.6-2.8.6c-2.4 0-5.2-1.7-5.2-5 0-3.9 3.4-7.3 8-7.3Z' fill='%23fbf6ee'/%3E%3Ccircle cx='12.6' cy='13.4' r='2.9' fill='%23fbf6ee'/%3E%3Ccircle cx='20' cy='9.8' r='2.9' fill='%23fbf6ee'/%3E%3Ccircle cx='27.4' cy='13.4' r='2.9' fill='%23fbf6ee'/%3E%3C/svg%3E"
+    >
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/success.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap site-header__inner">
+        <a class="brand" href="/" aria-label="PawFlow home">
+          <svg class="brand__mark" viewBox="0 0 40 40" width="34" height="34" aria-hidden="true">
+            <rect width="40" height="40" rx="12" fill="#0f766e"></rect>
+            <path
+              d="M20 17c4.6 0 8 3.4 8 7.3 0 3.3-2.8 5-5.2 5-1.1 0-1.9-.6-2.8-.6s-1.7.6-2.8.6c-2.4 0-5.2-1.7-5.2-5 0-3.9 3.4-7.3 8-7.3Z"
+              fill="#fbf6ee"
+            ></path>
+            <circle cx="12.6" cy="13.4" r="2.9" fill="#fbf6ee"></circle>
+            <circle cx="20" cy="9.8" r="2.9" fill="#fbf6ee"></circle>
+            <circle cx="27.4" cy="13.4" r="2.9" fill="#fbf6ee"></circle>
+          </svg>
+          <span>Paw<span class="brand__flow">Flow</span></span>
+        </a>
+        <a class="button button--ghost button--small" href="/">Back to store</a>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="success" aria-labelledby="success-title">
+        <div class="success__card" id="success-card" aria-live="polite">
+          <div class="success__icon" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              width="26"
+              height="26"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m5 12.5 4.5 4.5L19 7.5"></path>
+            </svg>
+          </div>
+          <p class="eyebrow">Order status</p>
+          <h1 id="success-title">Confirming your payment…</h1>
+          <p class="success__text" id="success-text">
+            Please wait. This page updates by itself in a few seconds.
+          </p>
+          <div id="success-details" hidden>
+            <table class="summary" id="success-summary"></table>
+            <p class="success__text" id="success-email-note">
+              A receipt is on its way to your email address. We will email you again when your order
+              ships.
+            </p>
+          </div>
+          <div class="success__actions">
+            <a class="button button--primary" href="/">Back to the store</a>
+            <a class="button button--ghost" href="/#faq">Read the FAQ</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer site-footer--slim">
+      <div class="wrap">
+        <p>© 2026 PawFlow · <a href="/privacy.html">Privacy</a> · <a href="/returns.html">Returns</a> · <a href="/terms.html">Terms</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
